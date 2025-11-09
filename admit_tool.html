@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>M7 Admit Likelihood — Prototype</title><link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<header class="site-header"><div class="container header-inner"><h1 class="logo">Magnificent Seven</h1><nav class="nav"><a href="index.html">Home</a><a href="admissions.html">Admissions</a></nav></div></header>
+<main class="container"><h2>M7 Admit Likelihood — Teaser</h2>
+<p class="lead">Enter basic profile details. This offline prototype uses a simple rule-based engine and stores sample submissions in the browser (localStorage).</p>
+<form id="admit-form" class="form">
+  <label>GMAT score: <input type="number" id="gmat" min="200" max="800" required></label>
+  <label>Undergrad GPA (4.0 scale): <input type="number" step="0.01" id="gpa" min="0" max="4" required></label>
+  <label>Years work experience: <input type="number" id="years" min="0" max="40" required></label>
+  <label>Industry: 
+    <select id="industry">
+      <option value="tech">Tech</option>
+      <option value="consulting">Consulting</option>
+      <option value="finance">Finance</option>
+      <option value="other">Other</option>
+    </select>
+  </label>
+  <label>Target schools (comma separated, e.g., Harvard,Wharton): <input type="text" id="targets" placeholder="Harvard,Stanford"></label>
+  <button type="submit" class="btn">Get Benchmark</button>
+</form>
+
+<section id="result" class="result" style="display:none;"></section>
+
+<script src="assets/js/admit_tool.js"></script>
+</main><footer class="site-footer"><div class="container">Prototype — Magnificent Seven</div></footer></body></html>
